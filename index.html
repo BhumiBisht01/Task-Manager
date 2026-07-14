@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+
+  <!-- Bootstrap CSS (from CDN) -->
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Our own custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container py-5">
+
+    <!-- Page Title -->
+    <h1 class="text-center mb-4"> My Task Manager</h1>
+
+    <!-- Form to add a new task -->
+    <form id="task-form" class="row g-2 mb-4">
+      <div class="col-9 col-md-10">
+        <input
+          type="text"
+          id="task-input"
+          class="form-control"
+          placeholder="Enter a new task..."
+          required
+        />
+      </div>
+      <div class="col-3 col-md-2">
+        <button type="submit" class="btn btn-primary w-100">Add</button>
+      </div>
+    </form>
+
+    <!-- Filter buttons -->
+    <div class="btn-group mb-3" role="group" aria-label="Filter tasks">
+      <button class="btn btn-outline-secondary filter-btn active" data-filter="all">All</button>
+      <button class="btn btn-outline-secondary filter-btn" data-filter="active">Active</button>
+      <button class="btn btn-outline-secondary filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <!-- Task list -->
+    <ul id="task-list" class="list-group"></ul>
+
+    <!-- Empty state message -->
+    <p id="empty-message" class="text-center text-muted mt-4 d-none">
+      No tasks here. Add one above! 
+    </p>
+
+    <!-- Task counter -->
+    <p class="text-center text-muted mt-3">
+      <span id="task-count">0</span> task(s) remaining
+    </p>
+
+  </div>
+
+  <!-- Bootstrap JS (needed for some Bootstrap components, not strictly required here but good practice) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Our own custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

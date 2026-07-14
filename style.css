@@ -1,0 +1,48 @@
+/* ==========================
+   Custom styles on top of Bootstrap
+   ========================== */
+
+body {
+  background-color: #f4f6f9;
+}
+
+/* Make the whole card area feel a bit softer */
+.container {
+  max-width: 600px;
+}
+
+/* Style for each task item */
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left side: checkbox + text */
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.task-text {
+  word-break: break-word;
+}
+
+/* Strike-through style for completed tasks */
+.completed .task-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Small spacing for action buttons inside each task */
+.task-actions button {
+  margin-left: 5px;
+}
+
+/* Highlight the active filter button */
+.filter-btn.active {
+  background-color: #0d6efd;
+  color: white;
+}
